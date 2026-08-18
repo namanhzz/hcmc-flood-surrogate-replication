@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -ex
+
+# This is the master script for the capsule. When you click "Reproducible Run", the code in this file will execute.
+
+# this convert data from dfs2 to numpy array inundation_data.npy. Re-run if need only
+# python -u pre_processing_data.py "$@"
+
+# Train ml models and plot some training information for the public paper
+python -u ml_models_score.py "$@"
+
+# Plot figures for the public paper
+python -u plots.py "$@"
+

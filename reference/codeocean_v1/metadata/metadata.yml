@@ -1,0 +1,70 @@
+metadata_version: 1
+name: Advanced Machine Learning-Based Surrogate Models for Urban Flood depth Modeling
+  in Ho Chi Minh City, Vietnam
+description: 'Real-time flooding prediction in tidal influence urban areas is an important
+  but challenging task. Multi-driver floods in urban areas and their non-linearity
+  in physical processes could be represented in physics-based numerical models (PBNMs)
+  but cost computational time which usually causing lagging in the predictions. Considering
+  that the performance of surrogate machine learning (ML) models and their flood prediction
+  capability is investigated in the current study, initially, the numerical 1D-2D
+  coupled model, MIKE+ is set to simulate the urban flooding of a worse-impacted flooded
+  area of Ho Chi Minh City, Vietnam. Then, nine (09) ML models, including AdaBoost,
+  Decision Tree, Gaussian Process, K-Nearest Neighbors, Linear Discriminant Analysis,
+  Naive Bayes, Neural Network, Random Forest, and Support Vector Machine are employed
+  to surrogate the PBNM and predict inundation depths of the study area domain. The
+  MIKE+ model simulated 806 scenarios on the computational grid domain of (1107 x
+  1513) cells with size = 2m, extracting 270,000 inundation points which are the input
+  data for training nine ML models to predict inundation depths for the study area.
+  Results show three ML models: Gaussian Process, Random Forest, and Neural Network
+  outperform the remaining models, with R2 of 0.997, 0.996, and 0.995, respectively.
+  The application of ML models can significantly reduce the simulation time by a physics-based
+  modelling approach and potentially apply it for real-time forecasting system.'
+tags:
+- Urban flooding; Real-time forecasting; Surrogate model; MIKE+ modelling; Machine
+  learning; Ho Chi Minh city
+authors:
+- name: Quang Thanh Dang
+  affiliations:
+  - name: DHI Viet Nam, District 1, Ho Chi Minh city, Viet Nam
+- name: Hoang Tran Ba
+  affiliations:
+  - name: Southern Institute of Water Resources Research, District 5, Ho Chi Minh
+      City, Vietnam
+- name: Le Ngoc Quyen
+  affiliations:
+  - name: Southern Regional Hydrometeorological Center, District 1, Ho Chi Minh city,
+      Viet Nam
+- name: Thanh Duc Dang
+  affiliations:
+  - name: Department of Civil and Environmental Engineering, University of South Florida,
+      Tampa, FL, USA 33620
+- name: Ahad Hasan Tanim
+  affiliations:
+  - name: Department of Civil and Environmental Engineering, University of South Carolina,
+      Columbia, SC 29208, USA
+- name: Quoc Bao Pham
+  affiliations:
+  - name: Faculty of Natural Sciences, Institute of Earth Sciences, University of
+      Silesia in Katowice, Będzińska street 60, 41-200, Sosnowiec, Poland
+- name: Van Hieu Bui
+  affiliations:
+  - name: Faculty of Information Technology, FPT University, Education Zone, Hoa Lac
+      Hi-tech Park, Ha Noi, Vietnam
+- name: Phong Nguyen Thanh
+  affiliations:
+  - name: Laboratory of Environmental Sciences and Climate Change, Institute for Computational
+      Science and Artificial Intelligence, Van Lang University, Ho Chi Minh City,
+      Vietnam
+- name: Son T. Mai
+  affiliations:
+  - name: School of Electronics, Electrical Engineering and Computer Science Queen's
+      University Belfast, UK
+- name: Duong Tran Anh
+  affiliations:
+  - name: Laboratory of Environmental Sciences and Climate Change, Institute for Computational
+      Science and Artificial Intelligence, Van Lang University, Ho Chi Minh City,
+      Vietnam
+corresponding_contributor:
+  name: Duong Tran Anh
+  email: duong.trananh@vlu.edu.vn
+

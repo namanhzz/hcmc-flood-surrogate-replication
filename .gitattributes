@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.npy binary
+*.dfs2 binary
+*.png binary
+

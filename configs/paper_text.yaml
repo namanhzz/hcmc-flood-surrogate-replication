@@ -1,0 +1,17 @@
+profile: paper_text
+authority: "Narrative in sections 3.3.2-3.3.3; does not reproduce released Table 1"
+scenario_order: tide_major
+tide_m: {start: -2.0, stop: 3.0, step: 0.2}
+rain_mm: {start: 0, stop: 300, step: 10}
+mask_scenario: {tide_m: 2.0, rain_mm: 200}
+mask_min_depth_m: 0.01
+feature_scaling: StandardScaler
+target_for_scores: "not specified in prose"
+test_size: 0.20
+stratify: "dry/wet at 0.01 m"
+repetitions: 5
+mlp_max_iter: 5000
+random_state: null
+metrics: [r2, mae, mse, rmse, median_absolute_error, max_error]
+models: [AB, DT, GP, KNN, LDA, NB, NN, RF, SVM]
+

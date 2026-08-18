@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: HCMC Flood Surrogate Replication
+message: Please cite both this replication and the original article.
+type: software
+version: 0.1.0
+date-released: 2026-08-18
+preferred-citation:
+  type: article
+  title: Application of machine learning-based surrogate models for urban flood depth modeling in Ho Chi Minh City, Vietnam
+  authors:
+    - family-names: Dang
+      given-names: Thanh Quang
+    - family-names: Tran
+      given-names: Ba Hoang
+    - family-names: Le
+      given-names: Quyen Ngoc
+  journal: Applied Soft Computing
+  volume: 150
+  year: 2024
+  doi: 10.1016/j.asoc.2023.111031
+
